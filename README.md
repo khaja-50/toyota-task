@@ -10,7 +10,7 @@ Built as part of the Nippon Toyota Internship Evaluation.
 
 **Live Application:** https://toyota-task.vercel.app
 
-**GitHub Repository:** https://github.com/ajaz-c-k/toyota-task
+**GitHub Repository:** https://github.com/khaja-50/toyota-task.git
 
 ---
 
@@ -155,7 +155,7 @@ models/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/ajaz-c-k/toyota-task.git
+git clone  https://github.com/khaja-50/toyota-task 
 cd toyota-task
 ```
 
